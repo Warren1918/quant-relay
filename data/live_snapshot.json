@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:17:16+08:00",
+  "generated_at": "2026-12-22T15:06:39+08:00",
   "stocks": [
     {
       "code": "000001",
@@ -12745,53 +12745,9 @@
     ]
   },
   "anomalies": {
-    "surges": [
-      {
-        "code": "300044",
-        "name": "*ST赛为",
-        "pct_current": 6.25,
-        "pct_prev": -20.0,
-        "delta_pct": 26.25
-      },
-      {
-        "code": "002024",
-        "name": "ST易购",
-        "pct_current": 6.522,
-        "pct_prev": -9.804,
-        "delta_pct": 16.33
-      },
-      {
-        "code": "000078",
-        "name": "ST海王",
-        "pct_current": 2.632,
-        "pct_prev": -9.524,
-        "delta_pct": 12.16
-      }
-    ],
-    "plunges": [
-      {
-        "code": "920055",
-        "name": "隆源股份",
-        "pct_current": -0.81,
-        "pct_prev": 0.693,
-        "delta_pct": -1.5
-      },
-      {
-        "code": "920067",
-        "name": "华晟智能",
-        "pct_current": -0.767,
-        "pct_prev": 0.732,
-        "delta_pct": -1.5
-      },
-      {
-        "code": "301118",
-        "name": "恒光股份",
-        "pct_current": 0.705,
-        "pct_prev": 2.216,
-        "delta_pct": -1.51
-      }
-    ],
-    "co_exposure": "形成局部板块脉冲共性"
+    "surges": [],
+    "plunges": [],
+    "co_exposure": "未形成单一因子共性暴露"
   },
   "meta": {
     "sample_count": 1400,
