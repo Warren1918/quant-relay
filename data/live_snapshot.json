@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:22:33+08:00",
+  "generated_at": "2026-12-25T14:57:29+08:00",
   "stocks": [
     {
       "code": "000001",
@@ -12745,53 +12745,9 @@
     ]
   },
   "anomalies": {
-    "surges": [
-      {
-        "code": "920505",
-        "name": "九菱科技",
-        "pct_current": 16.649,
-        "pct_prev": 0.071,
-        "delta_pct": 16.58
-      },
-      {
-        "code": "000980",
-        "name": "众泰汽车",
-        "pct_current": 5.785,
-        "pct_prev": -9.701,
-        "delta_pct": 15.49
-      },
-      {
-        "code": "002702",
-        "name": "海欣食品",
-        "pct_current": 10.0,
-        "pct_prev": -2.692,
-        "delta_pct": 12.69
-      }
-    ],
-    "plunges": [
-      {
-        "code": "300569",
-        "name": "天能重工",
-        "pct_current": -1.75,
-        "pct_prev": -0.249,
-        "delta_pct": -1.5
-      },
-      {
-        "code": "600617",
-        "name": "国新能源",
-        "pct_current": -2.952,
-        "pct_prev": -1.455,
-        "delta_pct": -1.5
-      },
-      {
-        "code": "688036",
-        "name": "传音控股",
-        "pct_current": 0.96,
-        "pct_prev": 2.484,
-        "delta_pct": -1.52
-      }
-    ],
-    "co_exposure": "形成局部板块脉冲共性"
+    "surges": [],
+    "plunges": [],
+    "co_exposure": "未形成单一因子共性暴露"
   },
   "meta": {
     "sample_count": 1400,
