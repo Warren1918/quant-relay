@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:42:15+08:00",
+  "generated_at": "2026-12-28T18:12:36+08:00",
   "stocks": [
     {
       "code": "000001",
@@ -12745,53 +12745,9 @@
     ]
   },
   "anomalies": {
-    "surges": [
-      {
-        "code": "300044",
-        "name": "*ST赛为",
-        "pct_current": 21.053,
-        "pct_prev": -20.833,
-        "delta_pct": 41.89
-      },
-      {
-        "code": "301560",
-        "name": "众捷股份",
-        "pct_current": 19.984,
-        "pct_prev": -11.666,
-        "delta_pct": 31.65
-      },
-      {
-        "code": "002491",
-        "name": "通鼎互联",
-        "pct_current": 10.009,
-        "pct_prev": -6.438,
-        "delta_pct": 16.45
-      }
-    ],
-    "plunges": [
-      {
-        "code": "002032",
-        "name": "苏 泊 尔",
-        "pct_current": -0.163,
-        "pct_prev": 1.34,
-        "delta_pct": -1.5
-      },
-      {
-        "code": "002230",
-        "name": "科大讯飞",
-        "pct_current": -2.563,
-        "pct_prev": -1.064,
-        "delta_pct": -1.5
-      },
-      {
-        "code": "000088",
-        "name": "盐 田 港",
-        "pct_current": 3.442,
-        "pct_prev": 5.02,
-        "delta_pct": -1.58
-      }
-    ],
-    "co_exposure": "形成局部板块脉冲共性"
+    "surges": [],
+    "plunges": [],
+    "co_exposure": "未形成单一因子共性暴露"
   },
   "meta": {
     "sample_count": 1400,
